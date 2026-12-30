@@ -5,7 +5,7 @@ Windows용 AI 비서 데스크톱 앱 **sinabrose** 배포 저장소입니다.
 ## 내려받기
 
 - 최신 설치 파일: [Releases (latest)](https://github.com/sinabrose/sinabrose/releases/latest)
-- 공식 사이트: https://sinabrose.com
+- 공식 사이트: [https://sinabrose.com](https://sinabrose.com/?src=gh)
 
 ## 설치 안내
 
